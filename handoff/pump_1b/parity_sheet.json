@@ -1,0 +1,238 @@
+{
+  "pack_id": "pump_1b",
+  "winner_model": "Ledoit-Wolf Regularized Mahalanobis Distance (ZCA Whitening)",
+  "artifact_file": "model.json",
+  "artifact_size_kb": 2.89,
+  "input_shape": [
+    "batch",
+    44
+  ],
+  "input_dtype": "float32",
+  "runtime_dependencies": [
+    "numpy",
+    "pandas"
+  ],
+  "split_guarantee": "All scalers, Ledoit-Wolf covariance parameters, health calibration constants (p50, scale, z_alert, k), and static 3x RMS thresholds were fitted strictly on early healthy baselines from NASA IMS Test Sets 1 and 3; 100% of Test Set 2 (Bearing 1 outer-race run-to-failure, 982 active snapshots) and a 10-day Test Set 3 healthy control window (1,440 snapshots) were locked out prior to preprocessing, training, and calibration.",
+  "default_unseen_scenario": "unseen_set2_full.csv",
+  "recommended_manifest_scenarios": [
+    {
+      "id": "full_unseen_set2",
+      "file": "unseen_set2_full.csv",
+      "size_kb": 453.7,
+      "label": "Locked Unseen Set 2 - Full 6.8-Day Run-to-Failure (Bearing 1 Outer Race)",
+      "default": true
+    },
+    {
+      "id": "set2_onset_zoom",
+      "file": "unseen_set2_onset_zoom.csv",
+      "size_kb": 200.4,
+      "label": "Locked Unseen Set 2 - 72-Hour Early-Warning Onset Zoom",
+      "default": false
+    },
+    {
+      "id": "healthy_control_10d",
+      "file": "unseen_healthy_control_10d.csv",
+      "size_kb": 667.8,
+      "label": "Locked Unseen 10-Day Healthy Control (Set 3 - Zero Failures)",
+      "default": false
+    },
+    {
+      "id": "val_set3_failure",
+      "file": "val_set3_failure_window.csv",
+      "size_kb": 297.0,
+      "label": "Secondary Failure Run - Set 3 Final 4.5 Days (Bearing 3 Outer Race)",
+      "default": false
+    }
+  ],
+  "default_parity_assertions": {
+    "csv": "unseen_set2_full.csv",
+    "rows_processed": 982,
+    "time_span_start": "2004-02-12 10:32:39",
+    "time_span_end": "2004-02-19 06:02:39",
+    "min_health_score": 0.05,
+    "median_health_score": 83.29,
+    "alert_episodes_count": 2,
+    "total_alert_steps": 209,
+    "total_alert_minutes": 2090,
+    "false_alarms_per_week_estimate": 0.0,
+    "healthy_control_10d_alert_count": 0,
+    "healthy_control_10d_min_health": 90.78,
+    "failure_timestamp": "2004-02-19 06:02:39",
+    "ai_alert_timestamp": "2004-02-17 07:52:39",
+    "ai_lead_time_hours": 46.17,
+    "ai_lead_time_days": 1.92,
+    "static_alarm_timestamp": "2004-02-19 03:32:39",
+    "static_lead_time_hours": 2.5,
+    "lead_time_gain_vs_static_hours": 43.67,
+    "ep1_top3_features": [
+      {
+        "feature": "b1_rms",
+        "share_pct": 29.86
+      },
+      {
+        "feature": "b1_kurtosis",
+        "share_pct": 28.39
+      },
+      {
+        "feature": "b1_crest",
+        "share_pct": 9.48
+      }
+    ],
+    "end_to_end_csv_ms": 15.84
+  },
+  "all_scenario_parity": {
+    "unseen_healthy_control_10d.csv": {
+      "csv": "unseen_healthy_control_10d.csv",
+      "rows_processed": 1440,
+      "time_span_start": "2004-04-03 07:41:57",
+      "time_span_end": "2004-04-13 08:31:57",
+      "min_health_score": 90.78,
+      "median_health_score": 100.0,
+      "alert_episodes_count": 0,
+      "total_alert_steps": 0,
+      "total_alert_minutes": 0,
+      "ai_alert_timestamp": null,
+      "ai_lead_time_hours": 0.0,
+      "ai_lead_time_days": 0.0,
+      "static_alarm_timestamp": null,
+      "static_lead_time_hours": 0.0,
+      "ep1_top3_features": [],
+      "episodes": [],
+      "end_to_end_csv_ms": 16.11
+    },
+    "unseen_set2_full.csv": {
+      "csv": "unseen_set2_full.csv",
+      "rows_processed": 982,
+      "time_span_start": "2004-02-12 10:32:39",
+      "time_span_end": "2004-02-19 06:02:39",
+      "min_health_score": 0.05,
+      "median_health_score": 83.29,
+      "alert_episodes_count": 2,
+      "total_alert_steps": 209,
+      "total_alert_minutes": 2090,
+      "ai_alert_timestamp": "2004-02-17 07:52:39",
+      "ai_lead_time_hours": 46.17,
+      "ai_lead_time_days": 1.92,
+      "static_alarm_timestamp": "2004-02-19 03:32:39",
+      "static_lead_time_hours": 2.5,
+      "ep1_top3_features": [
+        {
+          "feature": "b1_rms",
+          "share_pct": 29.86
+        },
+        {
+          "feature": "b1_kurtosis",
+          "share_pct": 28.39
+        },
+        {
+          "feature": "b1_crest",
+          "share_pct": 9.48
+        }
+      ],
+      "episodes": [
+        {
+          "start_idx": 704,
+          "end_idx": 763,
+          "start_ts": "2004-02-17 07:52:39",
+          "end_ts": "2004-02-17 17:42:39",
+          "alert_steps": 60
+        },
+        {
+          "start_idx": 833,
+          "end_idx": 981,
+          "start_ts": "2004-02-18 05:22:39",
+          "end_ts": "2004-02-19 06:02:39",
+          "alert_steps": 149
+        }
+      ],
+      "end_to_end_csv_ms": 15.84
+    },
+    "unseen_set2_onset_zoom.csv": {
+      "csv": "unseen_set2_onset_zoom.csv",
+      "rows_processed": 433,
+      "time_span_start": "2004-02-16 06:02:39",
+      "time_span_end": "2004-02-19 06:02:39",
+      "min_health_score": 0.05,
+      "median_health_score": 66.72,
+      "alert_episodes_count": 2,
+      "total_alert_steps": 209,
+      "total_alert_minutes": 2090,
+      "ai_alert_timestamp": "2004-02-17 07:52:39",
+      "ai_lead_time_hours": 46.17,
+      "ai_lead_time_days": 1.92,
+      "static_alarm_timestamp": "2004-02-19 03:32:39",
+      "static_lead_time_hours": 2.5,
+      "ep1_top3_features": [
+        {
+          "feature": "b1_rms",
+          "share_pct": 29.86
+        },
+        {
+          "feature": "b1_kurtosis",
+          "share_pct": 28.39
+        },
+        {
+          "feature": "b1_crest",
+          "share_pct": 9.48
+        }
+      ],
+      "episodes": [
+        {
+          "start_idx": 155,
+          "end_idx": 214,
+          "start_ts": "2004-02-17 07:52:39",
+          "end_ts": "2004-02-17 17:42:39",
+          "alert_steps": 60
+        },
+        {
+          "start_idx": 284,
+          "end_idx": 432,
+          "start_ts": "2004-02-18 05:22:39",
+          "end_ts": "2004-02-19 06:02:39",
+          "alert_steps": 149
+        }
+      ],
+      "end_to_end_csv_ms": 11.35
+    },
+    "val_set3_failure_window.csv": {
+      "csv": "val_set3_failure_window.csv",
+      "rows_processed": 642,
+      "time_span_start": "2004-04-13 08:41:57",
+      "time_span_end": "2004-04-18 02:32:55",
+      "min_health_score": 0.0,
+      "median_health_score": 100.0,
+      "alert_episodes_count": 1,
+      "total_alert_steps": 159,
+      "total_alert_minutes": 1590,
+      "ai_alert_timestamp": "2004-04-17 00:12:55",
+      "ai_lead_time_hours": 26.33,
+      "ai_lead_time_days": 1.1,
+      "static_alarm_timestamp": "2004-04-17 16:42:55",
+      "static_lead_time_hours": 9.83,
+      "ep1_top3_features": [
+        {
+          "feature": "b4_bpfo_env",
+          "share_pct": 23.9
+        },
+        {
+          "feature": "b3_bpfo_env",
+          "share_pct": 14.92
+        },
+        {
+          "feature": "b3_skew",
+          "share_pct": 13.61
+        }
+      ],
+      "episodes": [
+        {
+          "start_idx": 483,
+          "end_idx": 641,
+          "start_ts": "2004-04-17 00:12:55",
+          "end_ts": "2004-04-18 02:32:55",
+          "alert_steps": 159
+        }
+      ],
+      "end_to_end_csv_ms": 11.65
+    }
+  }
+}

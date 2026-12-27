@@ -1,0 +1,905 @@
+{
+  "static_rms_baseline": {
+    "rule": "any(b1_rms..b4_rms) > static_rms_threshold_g for persistence_steps consecutive rows",
+    "healthy_baseline_median_rms_g": 0.078668,
+    "static_rms_multiplier": 3.0,
+    "static_rms_threshold_g": 0.236005,
+    "persistence_steps": 3,
+    "persistence_minutes": 30
+  },
+  "static_rms_results": {
+    "unseen_set2": {
+      "triggered": true,
+      "timestamp": "2004-02-19 03:32:39",
+      "lead_time_hours": 2.5,
+      "lead_time_days": 0.1,
+      "episodes_count": 1
+    },
+    "unseen_healthy_control_10d": {
+      "triggered": false,
+      "timestamp": null,
+      "lead_time_hours": 0.0,
+      "lead_time_days": 0.0,
+      "episodes_count": 0
+    },
+    "val_set3_fail": {
+      "triggered": true,
+      "timestamp": "2004-04-17 16:42:55",
+      "lead_time_hours": 9.83,
+      "lead_time_days": 0.41,
+      "episodes_count": 1
+    },
+    "val_set1x_fail": {
+      "triggered": true,
+      "timestamp": "2003-11-25 13:57:32",
+      "lead_time_hours": 9.71,
+      "lead_time_days": 0.4,
+      "episodes_count": 2
+    }
+  },
+  "models": {
+    "pca": {
+      "label": "PCA Reconstruction (JSON)",
+      "artifact_file": "pca_model.json",
+      "artifact_kb": 3.68,
+      "cpu_score_set2_ms": 0.78,
+      "calibrator": {
+        "p50": 2.322,
+        "scale": 1.002071,
+        "z_alert": 4.0,
+        "k": 0.107696,
+        "ema_span_steps": 6,
+        "ema_span_minutes": 60,
+        "alert_threshold": 65.0,
+        "persistence_steps": 3,
+        "persistence_minutes": 30,
+        "cooldown_hours": 6.0,
+        "val_healthy_max_z_smooth": 3.0366,
+        "static_rms_baseline": {
+          "rule": "any(b1_rms..b4_rms) > static_rms_threshold_g for persistence_steps consecutive rows",
+          "healthy_baseline_median_rms_g": 0.078668,
+          "static_rms_multiplier": 3.0,
+          "static_rms_threshold_g": 0.236005,
+          "persistence_steps": 3,
+          "persistence_minutes": 30
+        }
+      },
+      "unseen_set2": {
+        "run": "unseen_set2",
+        "rows": 982,
+        "span_days": 6.81,
+        "min_health": 0.12,
+        "median_health": 84.53,
+        "alert_steps": 183,
+        "alert_minutes": 1830,
+        "episodes_count": 2,
+        "episodes": [
+          {
+            "start_idx": 705,
+            "end_idx": 760,
+            "start_ts": "2004-02-17 08:02:39",
+            "end_ts": "2004-02-17 17:12:39",
+            "alert_steps": 56
+          },
+          {
+            "start_idx": 847,
+            "end_idx": 981,
+            "start_ts": "2004-02-18 07:42:39",
+            "end_ts": "2004-02-19 06:02:39",
+            "alert_steps": 127
+          }
+        ],
+        "monotonicity_tail_spearman": 0.7975,
+        "failure_timestamp": "2004-02-19 06:02:39",
+        "ai_alert_timestamp": "2004-02-17 08:02:39",
+        "ai_lead_time_hours": 46.0,
+        "ai_lead_time_days": 1.92,
+        "ep1_top3_features": [
+          {
+            "feature": "b1_fft_low",
+            "share_pct": 17.21
+          },
+          {
+            "feature": "b1_kurtosis",
+            "share_pct": 15.08
+          },
+          {
+            "feature": "b3_fft_mid",
+            "share_pct": 13.74
+          }
+        ],
+        "ep1_bearing_shares_pct": {
+          "B1": 54.65,
+          "B2": 7.96,
+          "B3": 26.7,
+          "B4": 10.69
+        },
+        "ep1_target_bearing_share_pct": 54.65,
+        "early_48h_alert_steps": 0
+      },
+      "unseen_set2_gain_vs_static_hours": 43.5,
+      "unseen_healthy_control_10d": {
+        "run": "unseen_healthy_control_10d",
+        "rows": 1440,
+        "span_days": 10.03,
+        "min_health": 87.58,
+        "median_health": 100.0,
+        "alert_steps": 0,
+        "alert_minutes": 0,
+        "episodes_count": 0,
+        "episodes": [],
+        "monotonicity_tail_spearman": null,
+        "false_alarms_per_week": 0.0
+      },
+      "val_set1x_fail": {
+        "run": "val_set1x_fail",
+        "rows": 1078,
+        "span_days": 10.22,
+        "min_health": 0.84,
+        "median_health": 74.32,
+        "alert_steps": 459,
+        "alert_minutes": 4590,
+        "episodes_count": 4,
+        "episodes": [
+          {
+            "start_idx": 377,
+            "end_idx": 419,
+            "start_ts": "2003-11-19 13:46:07",
+            "end_ts": "2003-11-19 20:46:07",
+            "alert_steps": 10
+          },
+          {
+            "start_idx": 538,
+            "end_idx": 1013,
+            "start_ts": "2003-11-20 23:54:03",
+            "end_ts": "2003-11-24 19:27:32",
+            "alert_steps": 414
+          },
+          {
+            "start_idx": 1043,
+            "end_idx": 1073,
+            "start_ts": "2003-11-25 11:07:32",
+            "end_ts": "2003-11-25 16:07:32",
+            "alert_steps": 31
+          },
+          {
+            "start_idx": 1074,
+            "end_idx": 1077,
+            "start_ts": "2003-11-25 23:13:21",
+            "end_ts": "2003-11-25 23:39:56",
+            "alert_steps": 4
+          }
+        ],
+        "monotonicity_tail_spearman": -0.5308,
+        "failure_timestamp": "2003-11-25 23:39:56",
+        "ai_alert_timestamp": "2003-11-19 13:46:07",
+        "ai_lead_time_hours": 153.9,
+        "ai_lead_time_days": 6.41,
+        "ep1_top3_features": [
+          {
+            "feature": "b4_kurtosis",
+            "share_pct": 12.56
+          },
+          {
+            "feature": "b2_bpfi_env",
+            "share_pct": 11.8
+          },
+          {
+            "feature": "b4_fft_low",
+            "share_pct": 10.21
+          }
+        ],
+        "ep1_bearing_shares_pct": {
+          "B1": 23.72,
+          "B2": 23.79,
+          "B3": 6.4,
+          "B4": 46.09
+        },
+        "ep1_target_bearing_share_pct": 46.09,
+        "early_48h_alert_steps": 0
+      },
+      "val_set3_fail": {
+        "run": "val_set3_fail",
+        "rows": 642,
+        "span_days": 4.74,
+        "min_health": 0.0,
+        "median_health": 98.85,
+        "alert_steps": 159,
+        "alert_minutes": 1590,
+        "episodes_count": 1,
+        "episodes": [
+          {
+            "start_idx": 483,
+            "end_idx": 641,
+            "start_ts": "2004-04-17 00:12:55",
+            "end_ts": "2004-04-18 02:32:55",
+            "alert_steps": 159
+          }
+        ],
+        "monotonicity_tail_spearman": 0.8797,
+        "failure_timestamp": "2004-04-18 02:32:55",
+        "ai_alert_timestamp": "2004-04-17 00:12:55",
+        "ai_lead_time_hours": 26.33,
+        "ai_lead_time_days": 1.1,
+        "ep1_top3_features": [
+          {
+            "feature": "b4_bpfo_env",
+            "share_pct": 29.21
+          },
+          {
+            "feature": "b3_bpfo_env",
+            "share_pct": 20.76
+          },
+          {
+            "feature": "b2_bpfo_env",
+            "share_pct": 8.35
+          }
+        ],
+        "ep1_bearing_shares_pct": {
+          "B1": 2.15,
+          "B2": 17.98,
+          "B3": 31.22,
+          "B4": 48.65
+        },
+        "ep1_target_bearing_share_pct": 31.22,
+        "early_48h_alert_steps": 0
+      }
+    },
+    "mahalanobis": {
+      "label": "Ledoit-Wolf Mahalanobis ZCA (JSON)",
+      "artifact_file": "mahalanobis_model.json",
+      "artifact_kb": 2.62,
+      "cpu_score_set2_ms": 0.65,
+      "calibrator": {
+        "p50": 41.063438,
+        "scale": 12.486834,
+        "z_alert": 4.0,
+        "k": 0.107696,
+        "ema_span_steps": 6,
+        "ema_span_minutes": 60,
+        "alert_threshold": 65.0,
+        "persistence_steps": 3,
+        "persistence_minutes": 30,
+        "cooldown_hours": 6.0,
+        "val_healthy_max_z_smooth": 1.8186,
+        "static_rms_baseline": {
+          "rule": "any(b1_rms..b4_rms) > static_rms_threshold_g for persistence_steps consecutive rows",
+          "healthy_baseline_median_rms_g": 0.078668,
+          "static_rms_multiplier": 3.0,
+          "static_rms_threshold_g": 0.236005,
+          "persistence_steps": 3,
+          "persistence_minutes": 30
+        }
+      },
+      "unseen_set2": {
+        "run": "unseen_set2",
+        "rows": 982,
+        "span_days": 6.81,
+        "min_health": 0.05,
+        "median_health": 83.29,
+        "alert_steps": 209,
+        "alert_minutes": 2090,
+        "episodes_count": 2,
+        "episodes": [
+          {
+            "start_idx": 704,
+            "end_idx": 763,
+            "start_ts": "2004-02-17 07:52:39",
+            "end_ts": "2004-02-17 17:42:39",
+            "alert_steps": 60
+          },
+          {
+            "start_idx": 833,
+            "end_idx": 981,
+            "start_ts": "2004-02-18 05:22:39",
+            "end_ts": "2004-02-19 06:02:39",
+            "alert_steps": 149
+          }
+        ],
+        "monotonicity_tail_spearman": 0.8167,
+        "failure_timestamp": "2004-02-19 06:02:39",
+        "ai_alert_timestamp": "2004-02-17 07:52:39",
+        "ai_lead_time_hours": 46.17,
+        "ai_lead_time_days": 1.92,
+        "ep1_top3_features": [
+          {
+            "feature": "b1_rms",
+            "share_pct": 29.86
+          },
+          {
+            "feature": "b1_kurtosis",
+            "share_pct": 28.39
+          },
+          {
+            "feature": "b1_crest",
+            "share_pct": 9.48
+          }
+        ],
+        "ep1_bearing_shares_pct": {
+          "B1": 70.98,
+          "B2": 12.44,
+          "B3": 7.52,
+          "B4": 9.07
+        },
+        "ep1_target_bearing_share_pct": 70.98,
+        "early_48h_alert_steps": 0
+      },
+      "unseen_set2_gain_vs_static_hours": 43.67,
+      "unseen_healthy_control_10d": {
+        "run": "unseen_healthy_control_10d",
+        "rows": 1440,
+        "span_days": 10.03,
+        "min_health": 90.78,
+        "median_health": 100.0,
+        "alert_steps": 0,
+        "alert_minutes": 0,
+        "episodes_count": 0,
+        "episodes": [],
+        "monotonicity_tail_spearman": null,
+        "false_alarms_per_week": 0.0
+      },
+      "val_set1x_fail": {
+        "run": "val_set1x_fail",
+        "rows": 1078,
+        "span_days": 10.22,
+        "min_health": 0.11,
+        "median_health": 49.95,
+        "alert_steps": 580,
+        "alert_minutes": 5800,
+        "episodes_count": 5,
+        "episodes": [
+          {
+            "start_idx": 375,
+            "end_idx": 427,
+            "start_ts": "2003-11-19 13:26:07",
+            "end_ts": "2003-11-19 22:06:07",
+            "alert_steps": 38
+          },
+          {
+            "start_idx": 483,
+            "end_idx": 484,
+            "start_ts": "2003-11-20 16:19:03",
+            "end_ts": "2003-11-20 16:24:03",
+            "alert_steps": 2
+          },
+          {
+            "start_idx": 538,
+            "end_idx": 1040,
+            "start_ts": "2003-11-20 23:54:03",
+            "end_ts": "2003-11-24 23:57:32",
+            "alert_steps": 503
+          },
+          {
+            "start_idx": 1041,
+            "end_idx": 1073,
+            "start_ts": "2003-11-25 10:47:32",
+            "end_ts": "2003-11-25 16:07:32",
+            "alert_steps": 33
+          },
+          {
+            "start_idx": 1074,
+            "end_idx": 1077,
+            "start_ts": "2003-11-25 23:13:21",
+            "end_ts": "2003-11-25 23:39:56",
+            "alert_steps": 4
+          }
+        ],
+        "monotonicity_tail_spearman": -0.0331,
+        "failure_timestamp": "2003-11-25 23:39:56",
+        "ai_alert_timestamp": "2003-11-19 13:26:07",
+        "ai_lead_time_hours": 154.23,
+        "ai_lead_time_days": 6.43,
+        "ep1_top3_features": [
+          {
+            "feature": "b4_kurtosis",
+            "share_pct": 68.62
+          },
+          {
+            "feature": "b4_rms",
+            "share_pct": 7.23
+          },
+          {
+            "feature": "b3_crest",
+            "share_pct": 4.17
+          }
+        ],
+        "ep1_bearing_shares_pct": {
+          "B1": 3.03,
+          "B2": 3.03,
+          "B3": 6.47,
+          "B4": 87.47
+        },
+        "ep1_target_bearing_share_pct": 87.47,
+        "early_48h_alert_steps": 0
+      },
+      "val_set3_fail": {
+        "run": "val_set3_fail",
+        "rows": 642,
+        "span_days": 4.74,
+        "min_health": 0.0,
+        "median_health": 100.0,
+        "alert_steps": 159,
+        "alert_minutes": 1590,
+        "episodes_count": 1,
+        "episodes": [
+          {
+            "start_idx": 483,
+            "end_idx": 641,
+            "start_ts": "2004-04-17 00:12:55",
+            "end_ts": "2004-04-18 02:32:55",
+            "alert_steps": 159
+          }
+        ],
+        "monotonicity_tail_spearman": 0.911,
+        "failure_timestamp": "2004-04-18 02:32:55",
+        "ai_alert_timestamp": "2004-04-17 00:12:55",
+        "ai_lead_time_hours": 26.33,
+        "ai_lead_time_days": 1.1,
+        "ep1_top3_features": [
+          {
+            "feature": "b4_bpfo_env",
+            "share_pct": 23.9
+          },
+          {
+            "feature": "b3_bpfo_env",
+            "share_pct": 14.92
+          },
+          {
+            "feature": "b3_skew",
+            "share_pct": 13.61
+          }
+        ],
+        "ep1_bearing_shares_pct": {
+          "B1": 3.83,
+          "B2": 18.53,
+          "B3": 37.9,
+          "B4": 39.74
+        },
+        "ep1_target_bearing_share_pct": 37.9,
+        "early_48h_alert_steps": 0
+      }
+    },
+    "mlp_ae": {
+      "label": "MLP Autoencoder (ONNX)",
+      "artifact_file": "mlp_autoencoder.onnx",
+      "artifact_kb": 8.71,
+      "cpu_score_set2_ms": 0.78,
+      "calibrator": {
+        "p50": 1.305598,
+        "scale": 0.704042,
+        "z_alert": 4.84789,
+        "k": 0.08886,
+        "ema_span_steps": 6,
+        "ema_span_minutes": 60,
+        "alert_threshold": 65.0,
+        "persistence_steps": 3,
+        "persistence_minutes": 30,
+        "cooldown_hours": 6.0,
+        "val_healthy_max_z_smooth": 4.0399,
+        "static_rms_baseline": {
+          "rule": "any(b1_rms..b4_rms) > static_rms_threshold_g for persistence_steps consecutive rows",
+          "healthy_baseline_median_rms_g": 0.078668,
+          "static_rms_multiplier": 3.0,
+          "static_rms_threshold_g": 0.236005,
+          "persistence_steps": 3,
+          "persistence_minutes": 30
+        }
+      },
+      "unseen_set2": {
+        "run": "unseen_set2",
+        "rows": 982,
+        "span_days": 6.81,
+        "min_health": 0.0,
+        "median_health": 63.06,
+        "alert_steps": 499,
+        "alert_minutes": 4990,
+        "episodes_count": 6,
+        "episodes": [
+          {
+            "start_idx": 5,
+            "end_idx": 10,
+            "start_ts": "2004-02-12 11:22:39",
+            "end_ts": "2004-02-12 12:12:39",
+            "alert_steps": 6
+          },
+          {
+            "start_idx": 96,
+            "end_idx": 97,
+            "start_ts": "2004-02-13 02:32:39",
+            "end_ts": "2004-02-13 02:42:39",
+            "alert_steps": 2
+          },
+          {
+            "start_idx": 151,
+            "end_idx": 163,
+            "start_ts": "2004-02-13 11:42:39",
+            "end_ts": "2004-02-13 13:42:39",
+            "alert_steps": 10
+          },
+          {
+            "start_idx": 215,
+            "end_idx": 224,
+            "start_ts": "2004-02-13 22:22:39",
+            "end_ts": "2004-02-13 23:52:39",
+            "alert_steps": 2
+          },
+          {
+            "start_idx": 262,
+            "end_idx": 262,
+            "start_ts": "2004-02-14 06:12:39",
+            "end_ts": "2004-02-14 06:12:39",
+            "alert_steps": 1
+          },
+          {
+            "start_idx": 322,
+            "end_idx": 981,
+            "start_ts": "2004-02-14 16:12:39",
+            "end_ts": "2004-02-19 06:02:39",
+            "alert_steps": 478
+          }
+        ],
+        "monotonicity_tail_spearman": 0.8055,
+        "failure_timestamp": "2004-02-19 06:02:39",
+        "ai_alert_timestamp": "2004-02-12 11:22:39",
+        "ai_lead_time_hours": 162.67,
+        "ai_lead_time_days": 6.78,
+        "ep1_top3_features": [
+          {
+            "feature": "b3_bpfi_env",
+            "share_pct": 38.4
+          },
+          {
+            "feature": "b4_bpfi_env",
+            "share_pct": 11.04
+          },
+          {
+            "feature": "b3_fft_mid",
+            "share_pct": 9.43
+          }
+        ],
+        "ep1_bearing_shares_pct": {
+          "B1": 2.09,
+          "B2": 14.41,
+          "B3": 67.85,
+          "B4": 15.65
+        },
+        "ep1_target_bearing_share_pct": 2.09,
+        "early_48h_alert_steps": 21
+      },
+      "unseen_set2_gain_vs_static_hours": 160.17,
+      "unseen_healthy_control_10d": {
+        "run": "unseen_healthy_control_10d",
+        "rows": 1440,
+        "span_days": 10.03,
+        "min_health": 87.53,
+        "median_health": 100.0,
+        "alert_steps": 0,
+        "alert_minutes": 0,
+        "episodes_count": 0,
+        "episodes": [],
+        "monotonicity_tail_spearman": null,
+        "false_alarms_per_week": 0.0
+      },
+      "val_set1x_fail": {
+        "run": "val_set1x_fail",
+        "rows": 1078,
+        "span_days": 10.22,
+        "min_health": 0.06,
+        "median_health": 62.82,
+        "alert_steps": 537,
+        "alert_minutes": 5370,
+        "episodes_count": 3,
+        "episodes": [
+          {
+            "start_idx": 541,
+            "end_idx": 1040,
+            "start_ts": "2003-11-21 00:24:03",
+            "end_ts": "2003-11-24 23:57:32",
+            "alert_steps": 500
+          },
+          {
+            "start_idx": 1041,
+            "end_idx": 1073,
+            "start_ts": "2003-11-25 10:47:32",
+            "end_ts": "2003-11-25 16:07:32",
+            "alert_steps": 33
+          },
+          {
+            "start_idx": 1074,
+            "end_idx": 1077,
+            "start_ts": "2003-11-25 23:13:21",
+            "end_ts": "2003-11-25 23:39:56",
+            "alert_steps": 4
+          }
+        ],
+        "monotonicity_tail_spearman": 0.7011,
+        "failure_timestamp": "2003-11-25 23:39:56",
+        "ai_alert_timestamp": "2003-11-21 00:24:03",
+        "ai_lead_time_hours": 119.26,
+        "ai_lead_time_days": 4.97,
+        "ep1_top3_features": [
+          {
+            "feature": "b4_skew",
+            "share_pct": 26.02
+          },
+          {
+            "feature": "b4_bsf_env",
+            "share_pct": 15.4
+          },
+          {
+            "feature": "b4_bpfi_env",
+            "share_pct": 9.15
+          }
+        ],
+        "ep1_bearing_shares_pct": {
+          "B1": 5.68,
+          "B2": 2.45,
+          "B3": 18.29,
+          "B4": 73.58
+        },
+        "ep1_target_bearing_share_pct": 73.58,
+        "early_48h_alert_steps": 0
+      },
+      "val_set3_fail": {
+        "run": "val_set3_fail",
+        "rows": 642,
+        "span_days": 4.74,
+        "min_health": 0.0,
+        "median_health": 87.33,
+        "alert_steps": 160,
+        "alert_minutes": 1600,
+        "episodes_count": 1,
+        "episodes": [
+          {
+            "start_idx": 482,
+            "end_idx": 641,
+            "start_ts": "2004-04-17 00:02:55",
+            "end_ts": "2004-04-18 02:32:55",
+            "alert_steps": 160
+          }
+        ],
+        "monotonicity_tail_spearman": 0.9198,
+        "failure_timestamp": "2004-04-18 02:32:55",
+        "ai_alert_timestamp": "2004-04-17 00:02:55",
+        "ai_lead_time_hours": 26.5,
+        "ai_lead_time_days": 1.1,
+        "ep1_top3_features": [
+          {
+            "feature": "b4_bpfo_env",
+            "share_pct": 26.95
+          },
+          {
+            "feature": "b3_bsf_env",
+            "share_pct": 17.1
+          },
+          {
+            "feature": "b4_kurtosis",
+            "share_pct": 5.89
+          }
+        ],
+        "ep1_bearing_shares_pct": {
+          "B1": 0.42,
+          "B2": 14.94,
+          "B3": 41.9,
+          "B4": 42.74
+        },
+        "ep1_target_bearing_share_pct": 41.9,
+        "early_48h_alert_steps": 0
+      }
+    },
+    "cnn1d_ae": {
+      "label": "Causal 1D-CNN Autoencoder (ONNX)",
+      "artifact_file": "cnn1d_autoencoder.onnx",
+      "artifact_kb": 10.17,
+      "cpu_score_set2_ms": 16.82,
+      "calibrator": {
+        "p50": 1.080644,
+        "scale": 0.340144,
+        "z_alert": 9.937111,
+        "k": 0.043351,
+        "ema_span_steps": 6,
+        "ema_span_minutes": 60,
+        "alert_threshold": 65.0,
+        "persistence_steps": 3,
+        "persistence_minutes": 30,
+        "cooldown_hours": 6.0,
+        "val_healthy_max_z_smooth": 7.7902,
+        "static_rms_baseline": {
+          "rule": "any(b1_rms..b4_rms) > static_rms_threshold_g for persistence_steps consecutive rows",
+          "healthy_baseline_median_rms_g": 0.078668,
+          "static_rms_multiplier": 3.0,
+          "static_rms_threshold_g": 0.236005,
+          "persistence_steps": 3,
+          "persistence_minutes": 30
+        }
+      },
+      "unseen_set2": {
+        "run": "unseen_set2",
+        "rows": 982,
+        "span_days": 6.81,
+        "min_health": 0.0,
+        "median_health": 79.75,
+        "alert_steps": 219,
+        "alert_minutes": 2190,
+        "episodes_count": 2,
+        "episodes": [
+          {
+            "start_idx": 705,
+            "end_idx": 771,
+            "start_ts": "2004-02-17 08:02:39",
+            "end_ts": "2004-02-17 19:02:39",
+            "alert_steps": 67
+          },
+          {
+            "start_idx": 830,
+            "end_idx": 981,
+            "start_ts": "2004-02-18 04:52:39",
+            "end_ts": "2004-02-19 06:02:39",
+            "alert_steps": 152
+          }
+        ],
+        "monotonicity_tail_spearman": 0.8962,
+        "failure_timestamp": "2004-02-19 06:02:39",
+        "ai_alert_timestamp": "2004-02-17 08:02:39",
+        "ai_lead_time_hours": 46.0,
+        "ai_lead_time_days": 1.92,
+        "ep1_top3_features": [
+          {
+            "feature": "b1_kurtosis",
+            "share_pct": 11.63
+          },
+          {
+            "feature": "b1_rms",
+            "share_pct": 10.0
+          },
+          {
+            "feature": "b1_fft_high",
+            "share_pct": 7.37
+          }
+        ],
+        "ep1_bearing_shares_pct": {
+          "B1": 61.05,
+          "B2": 10.26,
+          "B3": 20.6,
+          "B4": 8.1
+        },
+        "ep1_target_bearing_share_pct": 61.05,
+        "early_48h_alert_steps": 0
+      },
+      "unseen_set2_gain_vs_static_hours": 43.5,
+      "unseen_healthy_control_10d": {
+        "run": "unseen_healthy_control_10d",
+        "rows": 1440,
+        "span_days": 10.03,
+        "min_health": 95.82,
+        "median_health": 100.0,
+        "alert_steps": 0,
+        "alert_minutes": 0,
+        "episodes_count": 0,
+        "episodes": [],
+        "monotonicity_tail_spearman": null,
+        "false_alarms_per_week": 0.0
+      },
+      "val_set1x_fail": {
+        "run": "val_set1x_fail",
+        "rows": 1078,
+        "span_days": 10.22,
+        "min_health": 0.14,
+        "median_health": 50.48,
+        "alert_steps": 598,
+        "alert_minutes": 5980,
+        "episodes_count": 5,
+        "episodes": [
+          {
+            "start_idx": 365,
+            "end_idx": 425,
+            "start_ts": "2003-11-19 11:46:07",
+            "end_ts": "2003-11-19 21:46:07",
+            "alert_steps": 50
+          },
+          {
+            "start_idx": 429,
+            "end_idx": 442,
+            "start_ts": "2003-11-20 11:50:35",
+            "end_ts": "2003-11-20 12:54:03",
+            "alert_steps": 9
+          },
+          {
+            "start_idx": 539,
+            "end_idx": 1040,
+            "start_ts": "2003-11-21 00:04:03",
+            "end_ts": "2003-11-24 23:57:32",
+            "alert_steps": 502
+          },
+          {
+            "start_idx": 1041,
+            "end_idx": 1073,
+            "start_ts": "2003-11-25 10:47:32",
+            "end_ts": "2003-11-25 16:07:32",
+            "alert_steps": 33
+          },
+          {
+            "start_idx": 1074,
+            "end_idx": 1077,
+            "start_ts": "2003-11-25 23:13:21",
+            "end_ts": "2003-11-25 23:39:56",
+            "alert_steps": 4
+          }
+        ],
+        "monotonicity_tail_spearman": 0.3538,
+        "failure_timestamp": "2003-11-25 23:39:56",
+        "ai_alert_timestamp": "2003-11-19 11:46:07",
+        "ai_lead_time_hours": 155.9,
+        "ai_lead_time_days": 6.5,
+        "ep1_top3_features": [
+          {
+            "feature": "b4_kurtosis",
+            "share_pct": 41.87
+          },
+          {
+            "feature": "b4_bpfo_env",
+            "share_pct": 12.7
+          },
+          {
+            "feature": "b4_crest",
+            "share_pct": 4.7
+          }
+        ],
+        "ep1_bearing_shares_pct": {
+          "B1": 8.64,
+          "B2": 3.86,
+          "B3": 8.06,
+          "B4": 79.44
+        },
+        "ep1_target_bearing_share_pct": 79.44,
+        "early_48h_alert_steps": 0
+      },
+      "val_set3_fail": {
+        "run": "val_set3_fail",
+        "rows": 642,
+        "span_days": 4.74,
+        "min_health": 0.0,
+        "median_health": 97.75,
+        "alert_steps": 158,
+        "alert_minutes": 1580,
+        "episodes_count": 1,
+        "episodes": [
+          {
+            "start_idx": 484,
+            "end_idx": 641,
+            "start_ts": "2004-04-17 00:22:55",
+            "end_ts": "2004-04-18 02:32:55",
+            "alert_steps": 158
+          }
+        ],
+        "monotonicity_tail_spearman": 0.9229,
+        "failure_timestamp": "2004-04-18 02:32:55",
+        "ai_alert_timestamp": "2004-04-17 00:22:55",
+        "ai_lead_time_hours": 26.17,
+        "ai_lead_time_days": 1.09,
+        "ep1_top3_features": [
+          {
+            "feature": "b4_bpfo_env",
+            "share_pct": 27.18
+          },
+          {
+            "feature": "b3_bpfo_env",
+            "share_pct": 8.69
+          },
+          {
+            "feature": "b4_kurtosis",
+            "share_pct": 8.58
+          }
+        ],
+        "ep1_bearing_shares_pct": {
+          "B1": 2.68,
+          "B2": 14.8,
+          "B3": 26.77,
+          "B4": 55.75
+        },
+        "ep1_target_bearing_share_pct": 26.77,
+        "early_48h_alert_steps": 0
+      }
+    }
+  }
+}

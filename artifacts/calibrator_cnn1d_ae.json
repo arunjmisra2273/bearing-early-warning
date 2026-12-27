@@ -1,0 +1,21 @@
+{
+  "p50": 1.080644,
+  "scale": 0.340144,
+  "z_alert": 9.937111,
+  "k": 0.043351,
+  "ema_span_steps": 6,
+  "ema_span_minutes": 60,
+  "alert_threshold": 65.0,
+  "persistence_steps": 3,
+  "persistence_minutes": 30,
+  "cooldown_hours": 6.0,
+  "val_healthy_max_z_smooth": 7.7902,
+  "static_rms_baseline": {
+    "rule": "any(b1_rms..b4_rms) > static_rms_threshold_g for persistence_steps consecutive rows",
+    "healthy_baseline_median_rms_g": 0.078668,
+    "static_rms_multiplier": 3.0,
+    "static_rms_threshold_g": 0.236005,
+    "persistence_steps": 3,
+    "persistence_minutes": 30
+  }
+}

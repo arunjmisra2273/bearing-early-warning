@@ -1,0 +1,398 @@
+[
+  {
+    "column": "b1_rms",
+    "bearing_index": 1,
+    "subsystem": "Bearing 1 - Shaft Support (Outer-Race Fault Target in Set 2)",
+    "feature_name": "AC Vibration RMS",
+    "unit": "g (RMS)",
+    "log_transformed": true,
+    "description": "Broadband vibration energy (DC-removed)"
+  },
+  {
+    "column": "b1_p2p",
+    "bearing_index": 1,
+    "subsystem": "Bearing 1 - Shaft Support (Outer-Race Fault Target in Set 2)",
+    "feature_name": "Peak-to-Peak Amplitude",
+    "unit": "g (Peak-to-Peak)",
+    "log_transformed": true,
+    "description": "Maximum shock excursion within 1s snapshot"
+  },
+  {
+    "column": "b1_kurtosis",
+    "bearing_index": 1,
+    "subsystem": "Bearing 1 - Shaft Support (Outer-Race Fault Target in Set 2)",
+    "feature_name": "Excess Kurtosis (Fisher)",
+    "unit": "dimensionless",
+    "log_transformed": false,
+    "description": "Impulsiveness / early spall impact indicator"
+  },
+  {
+    "column": "b1_crest",
+    "bearing_index": 1,
+    "subsystem": "Bearing 1 - Shaft Support (Outer-Race Fault Target in Set 2)",
+    "feature_name": "Crest Factor (Peak/RMS)",
+    "unit": "dimensionless",
+    "log_transformed": false,
+    "description": "Sharp transient impact ratio"
+  },
+  {
+    "column": "b1_skew",
+    "bearing_index": 1,
+    "subsystem": "Bearing 1 - Shaft Support (Outer-Race Fault Target in Set 2)",
+    "feature_name": "Skewness",
+    "unit": "dimensionless",
+    "log_transformed": false,
+    "description": "Waveform asymmetry"
+  },
+  {
+    "column": "b1_fft_low",
+    "bearing_index": 1,
+    "subsystem": "Bearing 1 - Shaft Support (Outer-Race Fault Target in Set 2)",
+    "feature_name": "FFT Low-Band Energy",
+    "unit": "g^2 (10-1000 Hz)",
+    "log_transformed": true,
+    "description": "Shaft speed harmonics & structural band"
+  },
+  {
+    "column": "b1_fft_mid",
+    "bearing_index": 1,
+    "subsystem": "Bearing 1 - Shaft Support (Outer-Race Fault Target in Set 2)",
+    "feature_name": "FFT Mid-Band Energy",
+    "unit": "g^2 (1-4 kHz)",
+    "log_transformed": true,
+    "description": "Mid-frequency bearing resonance band"
+  },
+  {
+    "column": "b1_fft_high",
+    "bearing_index": 1,
+    "subsystem": "Bearing 1 - Shaft Support (Outer-Race Fault Target in Set 2)",
+    "feature_name": "FFT High-Band Energy",
+    "unit": "g^2 (4-9.5 kHz)",
+    "log_transformed": true,
+    "description": "High-frequency stress-wave / micro-spall band"
+  },
+  {
+    "column": "b1_bpfo_env",
+    "bearing_index": 1,
+    "subsystem": "Bearing 1 - Shaft Support (Outer-Race Fault Target in Set 2)",
+    "feature_name": "BPFO Envelope Energy",
+    "unit": "g^2 (Envelope 236.4 Hz 1x-3x)",
+    "log_transformed": true,
+    "description": "Outer-race fault harmonics (Rexnord ZA-2115 @ 2000 RPM)"
+  },
+  {
+    "column": "b1_bpfi_env",
+    "bearing_index": 1,
+    "subsystem": "Bearing 1 - Shaft Support (Outer-Race Fault Target in Set 2)",
+    "feature_name": "BPFI Envelope Energy",
+    "unit": "g^2 (Envelope 296.9 Hz 1x-3x)",
+    "log_transformed": true,
+    "description": "Inner-race fault harmonics (Rexnord ZA-2115 @ 2000 RPM)"
+  },
+  {
+    "column": "b1_bsf_env",
+    "bearing_index": 1,
+    "subsystem": "Bearing 1 - Shaft Support (Outer-Race Fault Target in Set 2)",
+    "feature_name": "BSF Envelope Energy",
+    "unit": "g^2 (Envelope 139.9 Hz 1x-3x)",
+    "log_transformed": true,
+    "description": "Ball/roller spin harmonics (Rexnord ZA-2115 @ 2000 RPM)"
+  },
+  {
+    "column": "b2_rms",
+    "bearing_index": 2,
+    "subsystem": "Bearing 2 - Shaft Support (Loaded Mid-Span)",
+    "feature_name": "AC Vibration RMS",
+    "unit": "g (RMS)",
+    "log_transformed": true,
+    "description": "Broadband vibration energy (DC-removed)"
+  },
+  {
+    "column": "b2_p2p",
+    "bearing_index": 2,
+    "subsystem": "Bearing 2 - Shaft Support (Loaded Mid-Span)",
+    "feature_name": "Peak-to-Peak Amplitude",
+    "unit": "g (Peak-to-Peak)",
+    "log_transformed": true,
+    "description": "Maximum shock excursion within 1s snapshot"
+  },
+  {
+    "column": "b2_kurtosis",
+    "bearing_index": 2,
+    "subsystem": "Bearing 2 - Shaft Support (Loaded Mid-Span)",
+    "feature_name": "Excess Kurtosis (Fisher)",
+    "unit": "dimensionless",
+    "log_transformed": false,
+    "description": "Impulsiveness / early spall impact indicator"
+  },
+  {
+    "column": "b2_crest",
+    "bearing_index": 2,
+    "subsystem": "Bearing 2 - Shaft Support (Loaded Mid-Span)",
+    "feature_name": "Crest Factor (Peak/RMS)",
+    "unit": "dimensionless",
+    "log_transformed": false,
+    "description": "Sharp transient impact ratio"
+  },
+  {
+    "column": "b2_skew",
+    "bearing_index": 2,
+    "subsystem": "Bearing 2 - Shaft Support (Loaded Mid-Span)",
+    "feature_name": "Skewness",
+    "unit": "dimensionless",
+    "log_transformed": false,
+    "description": "Waveform asymmetry"
+  },
+  {
+    "column": "b2_fft_low",
+    "bearing_index": 2,
+    "subsystem": "Bearing 2 - Shaft Support (Loaded Mid-Span)",
+    "feature_name": "FFT Low-Band Energy",
+    "unit": "g^2 (10-1000 Hz)",
+    "log_transformed": true,
+    "description": "Shaft speed harmonics & structural band"
+  },
+  {
+    "column": "b2_fft_mid",
+    "bearing_index": 2,
+    "subsystem": "Bearing 2 - Shaft Support (Loaded Mid-Span)",
+    "feature_name": "FFT Mid-Band Energy",
+    "unit": "g^2 (1-4 kHz)",
+    "log_transformed": true,
+    "description": "Mid-frequency bearing resonance band"
+  },
+  {
+    "column": "b2_fft_high",
+    "bearing_index": 2,
+    "subsystem": "Bearing 2 - Shaft Support (Loaded Mid-Span)",
+    "feature_name": "FFT High-Band Energy",
+    "unit": "g^2 (4-9.5 kHz)",
+    "log_transformed": true,
+    "description": "High-frequency stress-wave / micro-spall band"
+  },
+  {
+    "column": "b2_bpfo_env",
+    "bearing_index": 2,
+    "subsystem": "Bearing 2 - Shaft Support (Loaded Mid-Span)",
+    "feature_name": "BPFO Envelope Energy",
+    "unit": "g^2 (Envelope 236.4 Hz 1x-3x)",
+    "log_transformed": true,
+    "description": "Outer-race fault harmonics (Rexnord ZA-2115 @ 2000 RPM)"
+  },
+  {
+    "column": "b2_bpfi_env",
+    "bearing_index": 2,
+    "subsystem": "Bearing 2 - Shaft Support (Loaded Mid-Span)",
+    "feature_name": "BPFI Envelope Energy",
+    "unit": "g^2 (Envelope 296.9 Hz 1x-3x)",
+    "log_transformed": true,
+    "description": "Inner-race fault harmonics (Rexnord ZA-2115 @ 2000 RPM)"
+  },
+  {
+    "column": "b2_bsf_env",
+    "bearing_index": 2,
+    "subsystem": "Bearing 2 - Shaft Support (Loaded Mid-Span)",
+    "feature_name": "BSF Envelope Energy",
+    "unit": "g^2 (Envelope 139.9 Hz 1x-3x)",
+    "log_transformed": true,
+    "description": "Ball/roller spin harmonics (Rexnord ZA-2115 @ 2000 RPM)"
+  },
+  {
+    "column": "b3_rms",
+    "bearing_index": 3,
+    "subsystem": "Bearing 3 - Shaft Support (Loaded Mid-Span; Outer/Inner Fault in Set 1 & 3)",
+    "feature_name": "AC Vibration RMS",
+    "unit": "g (RMS)",
+    "log_transformed": true,
+    "description": "Broadband vibration energy (DC-removed)"
+  },
+  {
+    "column": "b3_p2p",
+    "bearing_index": 3,
+    "subsystem": "Bearing 3 - Shaft Support (Loaded Mid-Span; Outer/Inner Fault in Set 1 & 3)",
+    "feature_name": "Peak-to-Peak Amplitude",
+    "unit": "g (Peak-to-Peak)",
+    "log_transformed": true,
+    "description": "Maximum shock excursion within 1s snapshot"
+  },
+  {
+    "column": "b3_kurtosis",
+    "bearing_index": 3,
+    "subsystem": "Bearing 3 - Shaft Support (Loaded Mid-Span; Outer/Inner Fault in Set 1 & 3)",
+    "feature_name": "Excess Kurtosis (Fisher)",
+    "unit": "dimensionless",
+    "log_transformed": false,
+    "description": "Impulsiveness / early spall impact indicator"
+  },
+  {
+    "column": "b3_crest",
+    "bearing_index": 3,
+    "subsystem": "Bearing 3 - Shaft Support (Loaded Mid-Span; Outer/Inner Fault in Set 1 & 3)",
+    "feature_name": "Crest Factor (Peak/RMS)",
+    "unit": "dimensionless",
+    "log_transformed": false,
+    "description": "Sharp transient impact ratio"
+  },
+  {
+    "column": "b3_skew",
+    "bearing_index": 3,
+    "subsystem": "Bearing 3 - Shaft Support (Loaded Mid-Span; Outer/Inner Fault in Set 1 & 3)",
+    "feature_name": "Skewness",
+    "unit": "dimensionless",
+    "log_transformed": false,
+    "description": "Waveform asymmetry"
+  },
+  {
+    "column": "b3_fft_low",
+    "bearing_index": 3,
+    "subsystem": "Bearing 3 - Shaft Support (Loaded Mid-Span; Outer/Inner Fault in Set 1 & 3)",
+    "feature_name": "FFT Low-Band Energy",
+    "unit": "g^2 (10-1000 Hz)",
+    "log_transformed": true,
+    "description": "Shaft speed harmonics & structural band"
+  },
+  {
+    "column": "b3_fft_mid",
+    "bearing_index": 3,
+    "subsystem": "Bearing 3 - Shaft Support (Loaded Mid-Span; Outer/Inner Fault in Set 1 & 3)",
+    "feature_name": "FFT Mid-Band Energy",
+    "unit": "g^2 (1-4 kHz)",
+    "log_transformed": true,
+    "description": "Mid-frequency bearing resonance band"
+  },
+  {
+    "column": "b3_fft_high",
+    "bearing_index": 3,
+    "subsystem": "Bearing 3 - Shaft Support (Loaded Mid-Span; Outer/Inner Fault in Set 1 & 3)",
+    "feature_name": "FFT High-Band Energy",
+    "unit": "g^2 (4-9.5 kHz)",
+    "log_transformed": true,
+    "description": "High-frequency stress-wave / micro-spall band"
+  },
+  {
+    "column": "b3_bpfo_env",
+    "bearing_index": 3,
+    "subsystem": "Bearing 3 - Shaft Support (Loaded Mid-Span; Outer/Inner Fault in Set 1 & 3)",
+    "feature_name": "BPFO Envelope Energy",
+    "unit": "g^2 (Envelope 236.4 Hz 1x-3x)",
+    "log_transformed": true,
+    "description": "Outer-race fault harmonics (Rexnord ZA-2115 @ 2000 RPM)"
+  },
+  {
+    "column": "b3_bpfi_env",
+    "bearing_index": 3,
+    "subsystem": "Bearing 3 - Shaft Support (Loaded Mid-Span; Outer/Inner Fault in Set 1 & 3)",
+    "feature_name": "BPFI Envelope Energy",
+    "unit": "g^2 (Envelope 296.9 Hz 1x-3x)",
+    "log_transformed": true,
+    "description": "Inner-race fault harmonics (Rexnord ZA-2115 @ 2000 RPM)"
+  },
+  {
+    "column": "b3_bsf_env",
+    "bearing_index": 3,
+    "subsystem": "Bearing 3 - Shaft Support (Loaded Mid-Span; Outer/Inner Fault in Set 1 & 3)",
+    "feature_name": "BSF Envelope Energy",
+    "unit": "g^2 (Envelope 139.9 Hz 1x-3x)",
+    "log_transformed": true,
+    "description": "Ball/roller spin harmonics (Rexnord ZA-2115 @ 2000 RPM)"
+  },
+  {
+    "column": "b4_rms",
+    "bearing_index": 4,
+    "subsystem": "Bearing 4 - Shaft Support (End Position; Roller Fault in Set 1)",
+    "feature_name": "AC Vibration RMS",
+    "unit": "g (RMS)",
+    "log_transformed": true,
+    "description": "Broadband vibration energy (DC-removed)"
+  },
+  {
+    "column": "b4_p2p",
+    "bearing_index": 4,
+    "subsystem": "Bearing 4 - Shaft Support (End Position; Roller Fault in Set 1)",
+    "feature_name": "Peak-to-Peak Amplitude",
+    "unit": "g (Peak-to-Peak)",
+    "log_transformed": true,
+    "description": "Maximum shock excursion within 1s snapshot"
+  },
+  {
+    "column": "b4_kurtosis",
+    "bearing_index": 4,
+    "subsystem": "Bearing 4 - Shaft Support (End Position; Roller Fault in Set 1)",
+    "feature_name": "Excess Kurtosis (Fisher)",
+    "unit": "dimensionless",
+    "log_transformed": false,
+    "description": "Impulsiveness / early spall impact indicator"
+  },
+  {
+    "column": "b4_crest",
+    "bearing_index": 4,
+    "subsystem": "Bearing 4 - Shaft Support (End Position; Roller Fault in Set 1)",
+    "feature_name": "Crest Factor (Peak/RMS)",
+    "unit": "dimensionless",
+    "log_transformed": false,
+    "description": "Sharp transient impact ratio"
+  },
+  {
+    "column": "b4_skew",
+    "bearing_index": 4,
+    "subsystem": "Bearing 4 - Shaft Support (End Position; Roller Fault in Set 1)",
+    "feature_name": "Skewness",
+    "unit": "dimensionless",
+    "log_transformed": false,
+    "description": "Waveform asymmetry"
+  },
+  {
+    "column": "b4_fft_low",
+    "bearing_index": 4,
+    "subsystem": "Bearing 4 - Shaft Support (End Position; Roller Fault in Set 1)",
+    "feature_name": "FFT Low-Band Energy",
+    "unit": "g^2 (10-1000 Hz)",
+    "log_transformed": true,
+    "description": "Shaft speed harmonics & structural band"
+  },
+  {
+    "column": "b4_fft_mid",
+    "bearing_index": 4,
+    "subsystem": "Bearing 4 - Shaft Support (End Position; Roller Fault in Set 1)",
+    "feature_name": "FFT Mid-Band Energy",
+    "unit": "g^2 (1-4 kHz)",
+    "log_transformed": true,
+    "description": "Mid-frequency bearing resonance band"
+  },
+  {
+    "column": "b4_fft_high",
+    "bearing_index": 4,
+    "subsystem": "Bearing 4 - Shaft Support (End Position; Roller Fault in Set 1)",
+    "feature_name": "FFT High-Band Energy",
+    "unit": "g^2 (4-9.5 kHz)",
+    "log_transformed": true,
+    "description": "High-frequency stress-wave / micro-spall band"
+  },
+  {
+    "column": "b4_bpfo_env",
+    "bearing_index": 4,
+    "subsystem": "Bearing 4 - Shaft Support (End Position; Roller Fault in Set 1)",
+    "feature_name": "BPFO Envelope Energy",
+    "unit": "g^2 (Envelope 236.4 Hz 1x-3x)",
+    "log_transformed": true,
+    "description": "Outer-race fault harmonics (Rexnord ZA-2115 @ 2000 RPM)"
+  },
+  {
+    "column": "b4_bpfi_env",
+    "bearing_index": 4,
+    "subsystem": "Bearing 4 - Shaft Support (End Position; Roller Fault in Set 1)",
+    "feature_name": "BPFI Envelope Energy",
+    "unit": "g^2 (Envelope 296.9 Hz 1x-3x)",
+    "log_transformed": true,
+    "description": "Inner-race fault harmonics (Rexnord ZA-2115 @ 2000 RPM)"
+  },
+  {
+    "column": "b4_bsf_env",
+    "bearing_index": 4,
+    "subsystem": "Bearing 4 - Shaft Support (End Position; Roller Fault in Set 1)",
+    "feature_name": "BSF Envelope Energy",
+    "unit": "g^2 (Envelope 139.9 Hz 1x-3x)",
+    "log_transformed": true,
+    "description": "Ball/roller spin harmonics (Rexnord ZA-2115 @ 2000 RPM)"
+  }
+]
