@@ -12,3 +12,4 @@ data/raw/
 
 # Large intermediate full-set feature caches (keep handoff unseen CSVs tracked)
 data/processed/
+hf_release/
