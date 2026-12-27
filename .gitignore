@@ -1,0 +1,14 @@
+# Python & Environments
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Raw NASA IMS archives & unpacked ~6 GB waveforms
+data/raw/
+*.zip
+*.rar
+*.7z
+
+# Large intermediate full-set feature caches (keep handoff unseen CSVs tracked)
+data/processed/
